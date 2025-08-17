@@ -1,0 +1,25 @@
+#!name=All IN ONE (Template)
+#!desc=Clean template (no piracy or license circumvention)
+# Shadowrocket Configuration - Template
+# Updated: 2025-08-17
+
+[General]
+bypass-system = true
+skip-proxy = *.local
+tun-excluded-routes = 192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12
+
+[Rule]
+# Example rules — edit as needed
+DOMAIN-SUFFIX,example.com,DIRECT
+DOMAIN,api.example.com,PROXY
+
+[URL Rewrite]
+# Example rewrite (placeholder)
+# ^https?://example\.com/path _ reject-200
+
+[MITM]
+# Keep empty or only include domains you own/operate
+hostname =
+
+[Script]
+# No scripts included in this template.
